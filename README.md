@@ -1,3 +1,8 @@
-security engineer. building things and then trying to break them
+### Hey, I'm Iza! 👋
+👩🏽‍💻 Security Engineer <br>
+🇧🇷 Born in Belo Horizonte, living in São Paulo <br>
+🛠️ Building things and then trying to break them
 
-> “Any sufficiently advanced technology is indistinguishable from magic.” – Arthur C. Clarke
+### Where you can find me
+✍🏽 [Blog](https://izabela.tech/) <br>
+💼 [LinkedIn](https://www.linkedin.com/in/izabela-matos/) <br>
