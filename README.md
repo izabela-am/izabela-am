@@ -1,5 +1,5 @@
 ### Hey, I'm Iza! 👋
-👩🏽‍💻 Security Engineer <br>
+👩🏽‍💻 Engineer & Security Researcher <br>
 🇧🇷 Born in Belo Horizonte, living in São Paulo <br>
 🛠️ Building things and then trying to break them
 
